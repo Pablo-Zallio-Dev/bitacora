@@ -6,7 +6,7 @@ export default function SectionGallery({lang}: {lang: 'es' | 'en'}) {
             const tripsList = dict[lang].trips;
 
   return (
-    <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 my-12 ">
+    <section className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-12 ">
       {tripsList.map((trip) => (
         <TripCard
           key={trip.slug}

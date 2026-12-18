@@ -2,6 +2,7 @@ import { dict } from '@/app/data/dictionary';
 import React, { useEffect } from 'react'
 import TextPage from '../atoms/TextPage';
 import Image from 'next/image';
+import InstagramBtn from '../atoms/InstagramBtn';
 
 export default function ModalAbout({ lang, setOpenModal }: { lang: 'es' | 'en', setOpenModal: () => void }) {
       const text = dict[lang].modal;
@@ -21,7 +22,7 @@ export default function ModalAbout({ lang, setOpenModal }: { lang: 'es' | 'en', 
                         </div>
                         <div className=" flex flex-col gap-4 sm:gap-6 lg:gap-8 py-8 ">
                               <h2 className=" font-cormorantGaramond text-2xl sm:text-3xl lg:text-5xl ">{text.titleModal}</h2>
-                              <TextPage className='max-w-lg leading-6 '>
+                              <TextPage className=' text-center leading-6 '>
                                     {text.textModal}
                               </TextPage>
                               <div className="relative w-3/4 lg:w-1/2 aspect-4/3 mx-auto ">
@@ -34,6 +35,7 @@ export default function ModalAbout({ lang, setOpenModal }: { lang: 'es' | 'en', 
                                     />
                               </div>
                         </div>
+                        <InstagramBtn />
                   </div>
             </section>
       )

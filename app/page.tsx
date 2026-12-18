@@ -4,6 +4,8 @@ import Container from './components/atoms/Container';
 import Header from './components/organisms/Header';
 import SectionTitle from './components/Molecules/SectionTitle';
 import SectionGallery from './components/Molecules/SectionGallery';
+import WhatsappBtn from './components/atoms/WhatsappBtn';
+import InstagramBtn from './components/atoms/InstagramBtn';
 
 export default function Home() {
       const [isDark, setIsDark] = useState(false);
@@ -45,8 +47,11 @@ export default function Home() {
                         <Header toggleTheme={toggleTheme} lang={lang} setLang={setLang} isDark={isDark} />
                         <SectionTitle lang={lang} />
                         <SectionGallery lang={lang} />
+                        <div className=" flex justify-center my-24 ">
+                              <InstagramBtn />
+                        </div>
+                        <WhatsappBtn />
                   </Container>
-                  <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
             </main>
       );
 }
